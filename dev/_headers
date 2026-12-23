@@ -3,6 +3,7 @@
   Strict-Transport-Security: max-age=31536000
   Cache-Control: public, max-age=300
   Referrer-Policy: no-referrer
+  ! Access-Control-Allow-Origin
 /.well-known/openid-configuration
   Content-Type: application/json
 /.well-known/jwks.json
